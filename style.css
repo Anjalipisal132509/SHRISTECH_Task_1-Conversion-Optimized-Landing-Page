@@ -1,0 +1,206 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  background: #1e90ff;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #ffdd59;
+}
+
+/* Hero */
+.hero {
+  height: 90vh;
+  background: linear-gradient(135deg, #1e90ff, #00bfff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-content span {
+  color: #ffdd59;
+}
+
+/* Animation (USED EVERYWHERE) */
+.animate-text {
+  animation: slideFade 1.3s ease forwards;
+}
+
+@keyframes slideFade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.btn {
+  background: #ffdd59;
+  color: #1e90ff;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #fff;
+}
+
+/* Section */
+.section {
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.section h2 {
+  color: #1e90ff;
+  margin-bottom: 20px;
+}
+
+.section p {
+  max-width: 650px;
+  margin: 0 auto 20px;
+}
+
+/* Stats Section */
+.stats-section {
+  background: #f8f9ff;
+  padding: 70px 5%;
+}
+
+.stats-section h2 {
+  color: #1e90ff;       /* Blue color for header */
+  font-size: 1.5rem;    /* Slightly larger */
+  text-align: center;    /* Center aligned */
+  margin-bottom: 30px;   /* Space between header and boxes */
+  font-weight: 700;
+}
+
+.stats-container {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: #fff;
+  flex: 1;
+  min-width: 250px;
+  padding: 40px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.stat-box h2 {
+  font-size: 2.5rem;
+  color: #1e90ff;
+}
+
+.stat-box p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Cards */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 250px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card i {
+  font-size: 2rem;
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+/* Contact FIX */
+.contact {
+  background: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .stats-container,
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
